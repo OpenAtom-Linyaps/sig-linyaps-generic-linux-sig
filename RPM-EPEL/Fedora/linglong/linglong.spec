@@ -103,6 +103,7 @@ cd build
 %{_prefix}/lib/sysusers.d/*.conf
 %{_prefix}/lib/tmpfiles.d/*.conf
 %{_prefix}/lib/systemd/system/*.service
+%{_prefix}/lib/systemd/system/*.path
 %{_prefix}/lib/systemd/system-preset/*.preset
 %{_prefix}/lib/systemd/system-environment-generators/*
 %{_prefix}/lib/systemd/user-environment-generators/*
@@ -111,6 +112,7 @@ cd build
 %{_libexecdir}/%{name}/ld-cache-generator
 %{_libexecdir}/%{name}/font-cache-generator
 %{_libexecdir}/%{name}/ll-init
+%{_libexecdir}/%{name}/ll-cdi-drv
 %{_libexecdir}/%{name}/ll-driver-detect
 %{_datadir}/bash-completion/completions/ll-cli
 %{_datadir}/zsh/vendor-completions/_ll-cli
