@@ -143,6 +143,9 @@ cd build
 %{_datadir}/%{name}/builder/uab/*
 
 %changelog
+* Thu Dec 3 2026 LFRon <ronforever@qq.com> - 1.15.0-3
+- Follow OpenAtom-Linyaps upstream
+
 * Sat Nov 21 2026 LFRon <ronforever@qq.com> - 1.15.0-2
 - Follow OpenAtom-Linyaps upstream
 
