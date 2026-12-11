@@ -1,11 +1,11 @@
 %global debug_package %{nil}
 Name:           linglong-box
 Version:        2.3.6
-Release:        1
+Release:        2
 Summary:        Linglong sandbox runtime.
 License:        LGPL v3
 URL:            https://github.com/OpenAtom-Linyaps/linyaps-box
-Source0:        https://github.com/OpenAtom-Linyaps/linyaps-box/archive/refs/heads/master.zip
+Source0:        https://github.com/OpenAtom-Linyaps/linyaps-box/archive/refs/tags/%{version}.tar.gz
 
 BuildRequires:  cmake git clang llvm glib2-devel glibc-static libstdc++-static gtest-devel gmock-devel libseccomp-devel libcap-devel lld systemd-devel
 Requires:       desktop-file-utils systemd
@@ -16,7 +16,7 @@ Recommends:     linglong-selinux erofs-fuse
 Linyaps sandbox with OCI standard.It is used by Linyaps.
 
 %prep
-%autosetup -p1 -n linyaps-box-master
+%autosetup -p1 -n linyaps-box-%{version}
 
 %define _debugsource_template %{nil}
 
@@ -45,6 +45,10 @@ cd build
 %{_bindir}/ll-box
 
 %changelog
+* Fri Dec 11 2026 LFRon <ronforever@qq.com> - 2.3.6-2
+- Follow linyaps-box stable tag update
+- Fix NVIDIA CDI problem on NVIDIA graphic card
+
 * Fri Nov 20 2026 LFRon <ronforever@qq.com> - 2.3.6-1
 - Follow the upstream master branch
 
