@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 Name:           linglong
 Version:        1.15.0
-Release:        5
+Release:        6
 Summary:        Linyaps is a secondary package manager on Linux.
 License:        LGPL v3
 URL:            https://gitee.com/LFRon/linyaps-generic-linux
