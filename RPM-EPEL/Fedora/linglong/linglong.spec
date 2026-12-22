@@ -44,7 +44,7 @@ Requires:       linglong-box linglong-bin = %{version}-%{release} git
 This Linyaps sub-package is a tool that makes it easy to build applications and dependencies.
 
 %prep
-%autosetup -p1 -n linyaps-1.14.5
+%autosetup -p1 -n linyaps-1.14.6
 
 %define _debugsource_template %{nil}
 
